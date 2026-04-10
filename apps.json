@@ -1,0 +1,23 @@
+{
+  "name": "2hard2catch Master Repo",
+  "identifier": "com.2hard2catch.masterrepo",
+  "subtitle": "Unified AltStore-compatible source pack",
+  "description": "Combined repo endpoint for SideStore, Feather and LiveContainer",
+  "iconURL": "https://apps.altstore.io/images/AltStore.png",
+  "apps": [
+    {
+      "name": "Community Source Bundle",
+      "bundleIdentifier": "com.2hard2catch.bundle",
+      "developerName": "2hard2catch",
+      "subtitle": "Loads community repos from a unified endpoint",
+      "version": "1.0",
+      "versionDate": "2026-04-10",
+      "downloadURL": "https://apps.altstore.io/AltStore.ipa",
+      "size": 1,
+      "localizedDescription": "This entry acts as a placeholder while enabling repo aggregation support.",
+      "iconURL": "https://apps.altstore.io/images/AltStore.png"
+    }
+  ],
+  "news": [],
+  "featuredApps": []
+}
